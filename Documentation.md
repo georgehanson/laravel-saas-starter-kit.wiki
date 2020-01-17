@@ -1,0 +1,1 @@
+Welcome to the documentation. Here you can see how you can use the starter kit to begin building Multi Tenanted SaaS applications quickly.
